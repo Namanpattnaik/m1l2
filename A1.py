@@ -1,0 +1,5 @@
+print("hi my name is Naman")
+print(100)
+print("i am naman\n i am 18 years old")
+print("naman ",100, "hi")
+print("i am cording now ",end="@")
